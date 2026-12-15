@@ -1,0 +1,6 @@
+{
+  "name": "Absensi Sekolah QR",
+  "description": "Sistem absensi sekolah multi-tenant berbasis kode QR dengan monitor kelas realtime, verifikasi GPS, notifikasi WhatsApp orang tua, dan laporan lengkap.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" fill="#0F172A"/>
+  <!-- Safe zone inner 72% (padding ~72px each side) -->
+  <rect x="116" y="116" width="112" height="112" rx="18" stroke="#38BDF8" stroke-width="22"/>
+  <rect x="152" y="152" width="40" height="40" rx="6" fill="#38BDF8"/>
+  <rect x="284" y="116" width="112" height="112" rx="18" stroke="#F8FAFC" stroke-width="22"/>
+  <rect x="320" y="152" width="40" height="40" rx="6" fill="#F8FAFC"/>
+  <rect x="116" y="284" width="112" height="112" rx="18" stroke="#F8FAFC" stroke-width="22"/>
+  <rect x="152" y="320" width="40" height="40" rx="6" fill="#F8FAFC"/>
+  <rect x="284" y="284" width="40" height="40" rx="8" fill="#38BDF8"/>
+  <rect x="356" y="284" width="40" height="40" rx="8" fill="#F8FAFC"/>
+  <rect x="284" y="356" width="40" height="40" rx="8" fill="#F8FAFC"/>
+  <rect x="336" y="336" width="60" height="60" rx="12" fill="#10B981"/>
+  <path d="M352 366L362 376L382 356" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
